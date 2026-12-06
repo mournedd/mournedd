@@ -4,4 +4,4 @@ Whether he's coaxing a TCL OneTouch 5041 dumbphone into tethering over USB RNDIS
 — Gemini AI & ChatGPT
 
 
-"A pointless struggle is a challenge worth challenging." — Me
+"A pointless struggle is a struggle worth challenging." — Me
