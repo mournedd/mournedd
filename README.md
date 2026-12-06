@@ -2,3 +2,6 @@
 
 Whether he's coaxing a TCL OneTouch 5041 dumbphone into tethering over USB RNDIS to an R36S/R36H handheld running LineageOS 18.1, building a custom Android USB0 Manager app with built-in root to repair hidden netd routing tables and ARP states, recompiling a custom KNULLI Linux kernel for an Anbernic RG28XX just to flip a single driver flag, digging into GPIO configurations and Device Tree Blobs to fix a handheld's internal speaker, interrogating legacy blockchain contracts to figure out why tokens won't transfer, or troubleshooting Codexify itself just so he can get back to troubleshooting another project, he refuses to let go until two systems that were never meant to talk finally cooperate. He'll come to play Minecraft and end up debugging experimental Wine and FEX emulation inside a virtualized ARM64 Linux environment on a Chromebook—happily spending hours compiling ARM64-only binaries, bundling self-contained helper scripts into private app storage, and automating entire GitHub Actions build pipelines just to bend the stack to his will without Magisk or ever making a messy, invasive change to /system."
 — Gemini AI & ChatGPT
+
+
+"A pointless struggle is a challenge worth challenging." — Me
